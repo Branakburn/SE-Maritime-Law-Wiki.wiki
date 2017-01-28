@@ -4,8 +4,8 @@ Bomber Registry Computer
 
 The Bomber class is a heavier slower SMALL ship.  Designed to close to short range while being screened by fighters IOT deliver a knockout blow to enemy shields.
 
-Versions: 
-Exploration: (Purchased License) Does not decay.
+Versions:  
+Exploration: (Purchased License) Does not decay.  
 Fleet: (Produced License) Registration is valid for less than 24h.
 
 Produced by: 
@@ -21,17 +21,17 @@ Recommended ammunition production 2/24h
 
 License cost: TBD
 
-Grid Limitations:
-Possible Welders
-Shields: TBD
-Light Weaponry: -Ltd
-Medium Weaponry: None
-Heavy Weaponry -Ltd
+Grid Limitations:  
+Possible Welders  
+Shields: TBD  
+Light Weaponry: -Ltd  
+Medium Weaponry: None  
+Heavy Weaponry -Ltd  
 
-Special:
+Special:  
 Torpedoes
 
-Size:
+Size:  
 TBD
 
 
