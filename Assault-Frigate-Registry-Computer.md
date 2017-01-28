@@ -6,10 +6,22 @@ The Assault Frigate is a heavier class then the strike corvette.  Designed to se
 
 Upgrade from Strike Corvette.
 
-This registry computer will produce:
-
-Ammunition class licenses to support the classes torpedo capabilities
+Produces: Ammunition class licenses to support the classes torpedo capabilities
 
 Recommended production 2/24h
 
 License cost: TBD
+
+Grid Limitations:
+No Welders
+Shields: TBD
+Light Weaponry +
+Medium Weaponry ++
+Heavy Weaponry -Ltd
+
+Special:
+Torpedoes
+
+Size:
+TBD
+
