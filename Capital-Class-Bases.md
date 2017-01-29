@@ -30,6 +30,6 @@ allows construction of Shipyard Mod
 
 
 Forward Operating Base
-The Forward Operating Base is 
+The Forward Operating Base is the terrestrial version of the Faction HQ it gains benefits from terrestrial Outposts placed in its zone of control
 
 
