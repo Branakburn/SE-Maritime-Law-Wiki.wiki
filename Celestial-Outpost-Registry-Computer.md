@@ -1,5 +1,6 @@
 
 # Celestial Outpost Registry Computer
+![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYhgw1Ga-p_ienDe8yuSjGhrGawo1MOeyJH5JgfHAEYjkxs5nkHg)
 >#List of attributes
 
 1. ###Block Limit
