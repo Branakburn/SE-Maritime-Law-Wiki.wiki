@@ -1,6 +1,6 @@
 # Capital Class Bases
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcDoA-ZTtyQ5bcSuA_RzLr72woWnUG534l6NqbPeom2-Cb0mTeWQ)
-
+![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrt2S1pGp7mpnhWqZ3ALQp2s80R-F1fDgUu4ii04QFvZ5I7X5GEg)
 Capital Bases
 Factions of four or more players are granted the ability to place a Faction HQ Registry Computer to serve as the HQ for the Faction.  This serves as the production center for the faction with the greatest construction and production facilities available under Maritime Law.  The Capital bases are where faction rewards are received. Capital Bases also 
 broadcast a zone of control, which provides early warning and threat detection as well as alerts non-faction entities of their entry into the zone.  The zone of control is also the basis on which faction rewards are determined.
