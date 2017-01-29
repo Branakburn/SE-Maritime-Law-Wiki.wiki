@@ -1,5 +1,5 @@
 # Capital Class Bases
-![](https://i.ytimg.com/vi/XTTGscEOokk/maxresdefault.jpg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcDoA-ZTtyQ5bcSuA_RzLr72woWnUG534l6NqbPeom2-Cb0mTeWQ)
 
 Capital Bases
 Factions of four or more players are granted the ability to place a Faction HQ Registry Computer to serve as the HQ for the Faction.  This serves as the production center for the faction with the greatest construction and production facilities available under Maritime Law.  The Capital bases are where faction rewards are received. Capital Bases also 
