@@ -3,12 +3,12 @@ Welcome to Contested Space (TEST)
 We are currently in our pre-alpha testing of a new mod. This is the test world for Maritime Law, a ship classification and registry system.
 This version of the server started at 0830 on 27 January 2017.
 
-****IMPORTATNT*****
+****IMPORTANT*****
 Fleet class limits are coming
 
 Please Check the WIKI @ https://github.com/Branakburn/SE-Maritime-Law-Wiki/wiki
 
-You must NAME all Grids and Merge your starter ship to a voxel for it to become permeant
+You must NAME all Grids and Merge your starter ship to a voxel for it to become permanent
 ***FOUR GRIDS Per Player***
 
 Utility Ships: 
