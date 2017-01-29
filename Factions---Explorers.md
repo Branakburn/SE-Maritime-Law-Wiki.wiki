@@ -1,9 +1,10 @@
+![](https://cdnb3.artstation.com/p/assets/images/images/000/226/275/large/simon-fetscher-po-lunar-base-2-e.jpg?1411991289)
+
 # Player Types:  
 Players are grouped into two types, Explorers and Factions.  
 ## Explorers are any group of three or fewer players.  
 Explorers are limited to player limits and gain no faction benefits and can not build faction grids.  
 
-![](https://cdnb3.artstation.com/p/assets/images/images/000/226/275/large/simon-fetscher-po-lunar-base-2-e.jpg?1411991289)
   
 ### Explorers are limited to:  
 No more than four grids per player  
