@@ -9,5 +9,6 @@ It is necessary for players to combine the production of utility ships and the r
 Limitations
 Permanently Stationary
 2 x Advance Refineries
+Do not have to be attached to a voxel.
 
 
