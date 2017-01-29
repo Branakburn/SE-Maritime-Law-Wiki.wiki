@@ -12,15 +12,15 @@ Recommended production 3/24h
 
 License cost: TBD
 
-Grid Limitations:
-No Welders
-Shields: TBD
-Light Weaponry ++
-Medium Weaponry ++
-Heavy Weaponry +
-
-Special:
-Torpedoes
-
-Size:
+Grid Limitations:  
+No Welders  
+Shields: TBD  
+Light Weaponry ++  
+Medium Weaponry ++  
+Heavy Weaponry +  
+  
+Special:  
+Torpedoes  
+  
+Size:  
 TBD
