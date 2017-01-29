@@ -41,4 +41,8 @@ Factions gain tiered upgrades between four and eight players, upgrades are cappe
   Third Capital Ship Registry is allowed (BTL, CV or DRD)  
   4 x Terrestrial Operating Posts can be built (Fleet Registry Computers)
   Forward Operating Base can be built (Terrestrial Version of Faction HQ) 
-
+  
+  
+BTL: Battleship  
+CV:  Carrier  
+DRD: Dreadnought  
