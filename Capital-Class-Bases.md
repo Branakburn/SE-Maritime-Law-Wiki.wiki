@@ -28,7 +28,7 @@ allows construction of Shipyard Mod
 1 x Nanite Factory
 
 
-
+![](http://a.dilcdn.com/bl/wp-content/uploads/sites/6/2016/01/first-order-troopers.jpg)
 Forward Operating Base
 The Forward Operating Base is the terrestrial version of the Faction HQ it gains benefits from terrestrial Outposts placed in its zone of control
 
