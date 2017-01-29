@@ -2,13 +2,14 @@
 
 # Player Types:  
 Players are grouped into two types, Explorers and Factions.  
+  
 ## Explorers are any group of three or fewer players.  
 Explorers are limited to player limits and gain no faction benefits and can not build faction grids.  
 
   
 ### Explorers are limited to:  
-No more than four grids per player  
-These grids are limited to Fleet grids only.  
+No more than four grids per player, these grids are limited to Fleet grids only.  
+
 Fleet grids are:  
 Outposts (Celestial and Terrestrial)  
 Utility Ships  
