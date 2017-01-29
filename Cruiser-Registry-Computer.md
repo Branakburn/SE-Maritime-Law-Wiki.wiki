@@ -8,16 +8,16 @@ Upgrade from Assault Frigate.
 
 Produces: Ammunition class licenses to support the classes torpedo capabilities
 
-Recommended production 2/24h
+Recommended production 3/24h
 
 License cost: TBD
 
 Grid Limitations:
 No Welders
 Shields: TBD
-Light Weaponry +
+Light Weaponry ++
 Medium Weaponry ++
-Heavy Weaponry -Ltd
+Heavy Weaponry +
 
 Special:
 Torpedoes
