@@ -27,6 +27,6 @@ Damage: High
 Range: 1200m  
 
 ### Extra Large  
-Fire Rate:  Very Slow
+Fire Rate:  Very Slow  
 Damage: Extreme  
 Range:  15000m  
