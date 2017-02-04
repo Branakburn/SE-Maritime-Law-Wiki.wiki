@@ -21,7 +21,7 @@ Deformable:No
 Mass:  
 
 ## Ceramic Armor
-An alternative to Heavy Block this Armor protects well against lasers and energy based weapons, however the highly brittle nature of Ceramic Armor makes it susceptible to blast damage
+An alternative to Heavy Block this Armor protects well against lasers and energy based weapons, however the highly brittle nature of Ceramic Armor makes it susceptible to blast damage  
 HP:  
 Deformable: No  
 Mass:  
