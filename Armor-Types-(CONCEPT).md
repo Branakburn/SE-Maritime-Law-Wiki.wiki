@@ -4,13 +4,13 @@ Ship armor is the protective blocks used to defend interior components once a sh
 
 ## Heavy Armor:  
 This is the most generic type of armor currently available This offers generic all around protection but is neither particularly good nor bad against all types of damage:  
-HP:  
+HP:    
 Deformable: Yes  
 Mass: 3,000 kg  
   
 ## Light Armor  
 Basic structural component, with minimal weight.  Offers very little protection  
-HP:  
+HP:    
 Deformable: Yes  
 Mass:  
 
