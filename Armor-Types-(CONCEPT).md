@@ -10,12 +10,12 @@ Mass: 3,000 kg
   
 ## Light Armor  
 Basic structural component, with minimal weight.  Offers very little protection  
-HP:    
+HP:  
 Deformable: Yes  
 Mass:  
-
+  
 ## Blast Door Block
-An alternative to Heavy Block Blast Door Armor offers good protection against Blast/Explosive Damage, but is highly susceptible to Energy Weapons
+An alternative to Heavy Block Blast Door Armor offers good protection against Blast/Explosive Damage, but is highly susceptible to Energy Weapons  
 HP:  
 Deformable:No  
 Mass:  
