@@ -30,3 +30,9 @@ Range: 1200m
 Fire Rate:  Very Slow  
 Damage: Extreme  
 Range:  15000m  
+
+# Special Weapons:
+
+Torpedo: A munition designed to deliver a massive overwhelming charge to shields disabling them for a short time
+
+AMS: High fire rate system designed to defeat projectiles, fighters and torpedoes, upgrades for faster fire rate. Can only be mounted on Corvettes.
