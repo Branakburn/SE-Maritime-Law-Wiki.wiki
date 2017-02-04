@@ -22,12 +22,12 @@ Mass:
 
 ## Ceramic Armor
 An alternative to Heavy Block this Armor protects well against lasers and energy based weapons, however the highly brittle nature of Ceramic Armor makes it susceptible to blast damage
-HP:
-Deformable: No
-Mass:
+HP:  
+Deformable: No  
+Mass:  
 
 ## Carbon Fiber
-A lightweight but expensive Armor that protects extremely well against ballistics, however is highly susceptible high heat weapons.
-HP:
-Deformable: YES, VERY
+A lightweight but expensive Armor that protects extremely well against ballistics, however is highly susceptible high heat weapons.  
+HP:  
+Deformable: YES, VERY  
 Mass: Low  
