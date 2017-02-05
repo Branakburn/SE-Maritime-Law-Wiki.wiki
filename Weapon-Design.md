@@ -19,10 +19,10 @@ The size of the weapon should only determine the amount of damage per shot or ra
 
 So a T1 Light laser should have the following stats:
 
-AI range: 800m (computational value of 1)
+AI range: 800m (computational value of 1)  
 Rate of Fire: 24 rnd/min or one shot every 2.5 seconds   
-Damage per shot : 4125 HP or .25 Heavy blocks
-Effectiveness vs Armor multiplier (.2)
+Damage per shot : 6187.5 HP or .375 Heavy blocks 
+
 
 Thus: Damage Coefficient gives us the base damage/shot of a Small Laser= 6187.5
 .15 * 1 (800/800: Range), * 60 seconds / , 24 (ROF) = ((DMG/Shot) * 16500 ) 6187.5 HP Dmg / shot
