@@ -4,7 +4,7 @@ Heavy Armor Blocks have 16,500 HP
   
 Weapon Coefficient =  Damage (16500:1) / Second (Based on weapon rate of fire) * (Max AI range of the weapon if (800m=1))  
 
-Goal for Weapon Coefficient by tiers:  
+Goal for Weapon Coefficient by tiers:  (Equals ~number of blocks destroyed / sec)
 T1 : .15  
 T2 : .2  
 T3 : .25  
@@ -22,9 +22,12 @@ So a T1 Light laser should have the following stats:
 AI range: 800m (computational value of 1)
 Rate of Fire: 24 rnd/min or one shot every 2.5 seconds   
 Damage per shot : 4125 HP or .25 Heavy blocks
+Effectiveness vs Armor multiplier (.2)
 
-Thus: Damage Coefficient = 
-1 (Range)(ROF)(DMG/Shot)/60 sec
+Thus: Damage Coefficient gives us the base damage/shot of a Small Laser= 6187.5
+.15 * 1 (800/800: Range), * 60 seconds / , 24 (ROF) = ((DMG/Shot) * 16500 ) 6187.5 HP Dmg / shot
+
+
 
 
 
