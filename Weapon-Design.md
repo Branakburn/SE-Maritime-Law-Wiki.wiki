@@ -24,6 +24,7 @@ AI range: 800m (computational value of 1)
 Rate of Fire: 24 rnd/min or one shot every 2.5 seconds   
 Damage per shot : 6187.5 HP or .375 Heavy blocks 
 
+This is without the resistance multiplier which will be featured later
 
 Thus: Damage Coefficient gives us the base damage/shot of a Small Laser= 6187.5
 .15 * 1 (800/800: Range), * 60 seconds / , 24 (ROF) = ((DMG/Shot) * 16500 ) 6187.5 HP Dmg / shot
