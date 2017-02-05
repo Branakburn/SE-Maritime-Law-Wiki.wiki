@@ -8,7 +8,7 @@ Lasers are highly concentrated energy weapons that do pinpoint armor penetrating
 Purpose: Highly concentrated structural damage at long range.  Can exploit fleet tactics to devastate ships whos shields are down.
 
 Max Range: 2k  
-AI 1500k  
+AI Range: 1500m  
 
 ## Plasma: 
 Highly Explosive energy based weapons that cause massive damage to shields, however the wide dispersion of explosive damage generally prevents plasma weapons from penetrating most armor types. Plasma weapons contain a high amount of potential energy in their munitions limiting their range, reload time and projectile velocity.  Plasma weapon mounts are also highly explosive and can cause significant explosions when destroyed or damaged.
